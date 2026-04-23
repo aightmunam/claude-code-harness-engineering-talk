@@ -31,7 +31,7 @@ jobs:
       - name: Render with Marp CLI
         run: |
           mkdir -p dist
-          npx --yes @marp-team/marp-cli@latest \
+          npm exec --yes --package=@marp-team/marp-cli -- marp \
             --html \
             --allow-local-files \
             --output dist/index.html \
